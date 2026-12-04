@@ -27,3 +27,4 @@ Number = how many posts asked for it.
 
 ## 📈 Progress log
 - Dec 4: Checklist created. 0 / 15 in Have.
+- Dec 4: Analyzed 14 Gulf job posts, built checklist, studied OWASP LLM Top 10.
